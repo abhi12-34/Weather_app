@@ -1,0 +1,176 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    color: white;
+    font-weight: 700px;
+    
+}
+
+body{
+    height: 100%;
+    width: 100%;
+    background: rgb(0, 0, 0); 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card{
+    height: 70%;
+    width: 30%;
+    background-color: rgba(255, 255, 255, 0.2); 
+    backdrop-filter: blur(10px);
+    box-shadow: 0px 0px 25px purple;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+    position: relative;
+    overflow: hidden;
+    row-gap: 10px;
+    border-radius: 20px;
+   
+}
+
+.card::after{
+    content: "";   /* kya add hoga card k aage  */
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    filter: blur(10px);
+    background-image: conic-gradient(red , green , blue , yellow);
+    border-radius: 20px; 
+    animation: spin ease-in 10s infinite; 
+    z-index: -1;
+    padding: 3px;
+    
+    
+} 
+ @keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+
+    
+ }
+
+    
+
+.nav{
+    margin-top: 13px;
+    height: 11%;
+    width: 95%;
+    
+    padding: 3px;
+    
+    display: flex;
+    justify-content: center;
+    
+    column-gap: 20px;
+}
+
+.nav input{
+    width: 70%;
+    height: 100%;
+    border-radius: 15px;
+    background: none;
+    padding-left: 10px;
+    color: white;
+    font-weight: 800px;
+}
+
+input::placeholder{
+    color: white;
+    font-weight: 700px;
+}
+
+#search{
+    height: 100%;
+    border-radius: 50%;
+    width: 10%;
+    cursor: pointer;
+    background: none;
+}
+
+#errorMsg{
+    opacity: 0;
+    color: red;
+    transition: opacity ease-in 0.4s;
+}
+#invalidCity{
+    opacity: 0;
+    color: red;
+    transition: opacity ease-in 0.4s;
+}
+
+img{
+    opacity: 0;  
+    margin-top: 8px;
+    height: 30%;
+    width: 30%;
+    object-fit: fill;
+    transition: opacity ease-in 0.5s;
+}
+
+.status{
+   
+    display: flex;
+    align-items: baseline;
+    
+}
+
+.humidity{
+    opacity: 0;
+    display: flex;
+    column-gap: 15px;
+    justify-content: center;
+    align-items: center;
+    transition: opacity ease-in 0.5s;
+}
+
+.humidity img{
+    height: 87%;
+    width: 25%;
+    object-fit: fill;
+}
+
+
+@media (max-width:867px) {
+    .card{
+        width:60%;
+    }
+}
+@media (max-width:500px) {
+    html{
+        font-size: 13px;
+    }
+    .card{
+        width:50%;
+    }
+    
+    .humidity{
+        column-gap: 5px;
+    }   
+
+    img{
+        height: 25%;
+        width: 25%;
+    }
+    
+    .nav input{
+        font-size: 10px;
+    }
+
+    .nav{
+        column-gap: 13px;
+    }
+    
+    
+}
+
+@media (max-width:360px) {
+    .card{
+        width:70%;
+    }
+}

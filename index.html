@@ -1,0 +1,43 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
+</head>
+<body>
+    <div class="card">
+        <div class="nav">
+            <input id="input" type="text" placeholder="enter your location" autocomplete="off">
+            <button id="search"><i class="fa-solid fa-magnifying-glass"></i></button>
+        </div>
+        <p id="errorMsg"></p>
+        <img id="weather_icon" src="" alt="">
+        
+        <h1 id="temp"></h1>    
+        <h1 id="city"> </h1>
+        
+        <p id="invalidCity"></p>
+        <div class="status">
+            <div class="humidity">
+                <img src="images/humidity.png" alt="">
+                <div class="info">
+                    <p id="humidity_percent"> </p>
+                    <p>Humidity</p>
+                </div>
+            </div>
+            <div class="humidity">
+                <img src="images/cloud.png" alt="">
+                <div class="info">
+                    <span id="wind_speed"> </span>
+                    <div>Wind Speed</div>
+                </div>
+            </div>
+
+        </div> 
+    </div>
+
+<script src="script.js"></script>
+</body>
+</html>
