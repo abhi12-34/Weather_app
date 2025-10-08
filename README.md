@@ -9,5 +9,5 @@
  🎨 Clean & minimal UI for better user experience
 💡 This project helped me understand API integration, DOM manipulation, and form validation in JavaScript.
 
-
+![image alt](https://github.com/abhi12-34/Weather_app/blob/main/Screenshot%202025-10-08%20224037.png?raw=true)
 
